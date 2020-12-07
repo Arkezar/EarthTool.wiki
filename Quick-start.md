@@ -21,4 +21,6 @@ Execute `EarthTool.exe msh <filepath>` and MSH file will be extracted and conver
 ![Options](quick-start/mshconvert.png)
 
 ## Load model to Blender
-
+1. Import converted `.obj` file to blender
+![Options](quick-start/mshconvert.png)
+2.
