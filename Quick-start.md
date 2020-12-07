@@ -22,9 +22,9 @@ Execute `EarthTool.exe msh <filepath>` and MSH file will be extracted and conver
 
 ## Load model to Blender
 1. Import converted `.obj` file to blender
-![Options](quick-start/importobj1.png)
+![Options](quick-start/importobj.png)
 2. You should see loaded part in your blender viewport
-![Options](quick-start/importobj1.png)
+![Options](quick-start/importobj2.png)
 3. Set vertices normals for imported model
 ![Options](quick-start/normals1.png)
 4. `Material Properties > Surface` options should look like this
