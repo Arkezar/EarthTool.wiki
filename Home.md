@@ -1,5 +1,6 @@
-Welcome to the EarthTool wiki!
+# Welcome to the EarthTool wiki!
 
+## Usage
 ```
 Usage:
   EarthTool [options] [command]
