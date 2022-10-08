@@ -50,6 +50,6 @@ image::quick-start/importobj2.png[]
 
 image::quick-start/preview.png[]
 
-- Where applicable animations should also me available
+- Where applicable animations should also be available
 
 image::quick-start/final.webp[]
