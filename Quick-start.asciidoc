@@ -1,6 +1,6 @@
 == Prerequisites
 
-- https://dotnet.microsoft.com/download/dotnet/current/runtime[NET Core 5.0 Runtime x86]
+- https://dotnet.microsoft.com/download/dotnet/current/runtime[.NET 6 Runtime x64]
 
 == Installation
 
