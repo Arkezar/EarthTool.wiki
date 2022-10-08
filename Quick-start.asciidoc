@@ -1,0 +1,55 @@
+== Prerequisites
+
+- https://dotnet.microsoft.com/download/dotnet/current/runtime[NET Core 5.0 Runtime x86]
+
+== Installation
+
+Just grab current https://github.com/Arkezar/EarthTool/releases[release]
+
+== Basic Usage
+
+Execute `EarthTool.CLI.exe` from command line or PowerShell and it should display available options
+
+image::quick-start/options.png[]
+
+=== Extracting WD archive
+
+Execute `EarthTool.CLI.exe wd <filepath> [-o <output folder>]` and WD archive will be extracted to subfolder in filepath directory or provided output folder.
+
+image::quick-start/wdextraction.png[]
+
+=== Converting mesh to Collada
+
+Execute `EarthTool.CLI.exe msh <filepath> [-o <output folder>]` and MSH file will be converted to DAE file (Collada) in subfolder of provided filepath directory or optional output folder.
+
+image::quick-start/mshconvert.png[]
+
+=== Converting tex to png
+
+Execute `EarthTool.CLI.exe tex <filepath> [-o <output folder>]` and TEX file will be converted to PNG in subfolder of provided filepath directory or optional output folder.
+
+image::quick-start/texconvert.png[]
+
+=== Importing in Blender
+
+- Place texture PNG files used by model (as listed in output during convertion of MSH file) in Texture folder relative to DAE model file
+
+image::quick-start/folderstruct1.png[]
+
+image::quick-start/folderstruct2.png[]
+
+- Import DAE file in Blender
+
+image::quick-start/importobj.png[]
+
+- Imported model should look like that
+
+image::quick-start/importobj2.png[]
+
+- Texture should be automatically loaded and visible with `Material Preview`
+
+image::quick-start/preview.png[]
+
+- Where applicable animations should also me available
+
+image::quick-start/final.webp[]
